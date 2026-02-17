@@ -8,3 +8,7 @@ float resta(a,b){
 return a-b;
 
 }
+
+float multiplicar(a,b){
+return a*b;
+}
